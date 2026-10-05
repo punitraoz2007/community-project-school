@@ -1,0 +1,6 @@
+{
+  "name": "Aarambh Public School",
+  "description": "Modern, friendly and trustworthy Play School & Classes 1 to 8 school website in India with admissions, academics, facilities, safety and student life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
